@@ -1,6 +1,6 @@
- <div align="center">
+<div align="center">
 
-<img src="./assets/elmon-studio-3d.webp" width="100%" alt="ELMON STUDIO 3D"/>
+<img src="./elmon-studio-3d.webp" width="100%" alt="ELMON STUDIO 3D"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Orbitron&weight=700&size=24&pause=1000&color=00A6FF&center=true&vCenter=true&width=700&height=60&lines=WELCOME+TO+MY+PROFILE;ELMON+STUDIO+3D;CREATIVE+DEVELOPER;DESIGN+%7C+CODE+%7C+CREATE)](https://git.io/typing-svg)
 
