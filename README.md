@@ -19,11 +19,7 @@
 
 <img src="./h-tech.svg" width="100%" alt="h-tech"/>
 
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=python,html,css,js,php,mysql,git,github,vscode,blender&perline=5)](https://skillicons.dev)
-
-</div>
+<img src="./tech.svg" width="100%" alt="tech stack"/>
 
 <img src="./h-stats.svg" width="100%" alt="h-stats"/>
 
@@ -37,6 +33,10 @@
 <img width="80%" src="https://streak-stats.demolab.com/?user=elmon877&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
+
+<img src="./h-graph.svg" width="100%" alt="3D contribution graph"/>
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution"/>
 
 <img src="./footer.svg" width="100%" alt="footer"/>
 
