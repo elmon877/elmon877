@@ -2,24 +2,22 @@
 
 <img src="./elmon-banner-heli.webp" width="100%" alt="ELMON STUDIO 3D"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Orbitron&weight=700&size=24&pause=1000&color=00A6FF&center=true&vCenter=true&width=700&height=60&lines=WELCOME+TO+MY+PROFILE;ELMON+STUDIO+3D;CREATIVE+DEVELOPER;DESIGN+%7C+CODE+%7C+CREATE)](https://git.io/typing-svg)
-
-**3D ARTIST • DEVELOPER • CREATIVE TECHNOLOGIST**
-
-[![GitHub](https://img.shields.io/badge/GitHub-elmon877-0077FF?style=for-the-badge&logo=github)](https://github.com/elmon877)
+<img src="./welcome.svg" width="100%" alt="welcome"/>
 
 </div>
 
----
+<img src="./h-about.svg" width="100%" alt="h-about"/>
 
-## 👨‍💻 ABOUT ME
+<img src="./about.svg" width="100%" alt="about"/>
 
-I'm **Elmon**, a Computer Science student who builds software and 3D work.
-I enjoy turning ideas into web apps, models and animations.
+<img src="./h-projects.svg" width="100%" alt="h-projects"/>
 
----
+<p align="center">
+<img src="./card-3d.svg" width="49%" alt="card-3d"/>
+<img src="./card-web.svg" width="49%" alt="card-web"/>
+</p>
 
-## 🧰 TECH STACK
+<img src="./h-tech.svg" width="100%" alt="h-tech"/>
 
 <div align="center">
 
@@ -27,7 +25,7 @@ I enjoy turning ideas into web apps, models and animations.
 
 </div>
 
-## 📊 GITHUB ANALYTICS
+<img src="./h-stats.svg" width="100%" alt="h-stats"/>
 
 <div align="center">
 
@@ -40,38 +38,8 @@ I enjoy turning ideas into web apps, models and animations.
 
 </div>
 
-<!-- Aktifkan setelah workflow berhasil:
-## 🌌 3D CONTRIBUTION GRAPH
+<img src="./footer.svg" width="100%" alt="footer"/>
 
-<div align="center">
-
-![3D Contribution](./profile-3d-contrib/profile-night-rainbow.svg)
-
-</div>
--->
-
-## 🚀 MY PHILOSOPHY
-
-```python
-class ElmonStudio:
-    def __init__(self):
-        self.name = "ELMON STUDIO 3D"
-        self.focus = ["Coding", "3D Design", "Animation"]
-        self.motto = "Imagine. Design. Create."
-
-    def future(self):
-        return "Building Digital Experiences 🚀"
-
-studio = ElmonStudio()
-print(studio.future())
-```
-
-<div align="center">
-
----
-
-**THANK YOU FOR VISITING MY PROFILE**
-
-`ELMON STUDIO 3D — WHERE IDEAS BECOME REALITY`
-
-</div>
+<p align="center">
+<a href="https://github.com/elmon877"><img src="https://img.shields.io/badge/GitHub-elmon877-0077FF?style=for-the-badge&logo=github" alt="GitHub"/></a>
+</p>
