@@ -1,14 +1,12 @@
- 
-<div align="center">
+ <div align="center">
 
-<img src="assets/elmon-studio-3d.webp" width="100%" alt="ELMON STUDIO 3D Logo"/>
+<img src="./assets/elmon-studio-3d.webp" width="100%" alt="ELMON STUDIO 3D"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=1000&color=00A6FF&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+GITHUB;ELMON+STUDIO+3D;CREATIVE+DEVELOPER;BUILDING+THE+FUTURE+IN+3D" alt="Animated typing"/>
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Orbitron&weight=700&size=24&pause=1000&color=00A6FF&center=true&vCenter=true&width=700&height=60&lines=WELCOME+TO+MY+PROFILE;ELMON+STUDIO+3D;CREATIVE+DEVELOPER;DESIGN+%7C+CODE+%7C+CREATE)](https://git.io/typing-svg)
 
-### `CREATIVITY × TECHNOLOGY × INNOVATION`
+**3D ARTIST • DEVELOPER • CREATIVE TECHNOLOGIST**
 
-[![GitHub](https://img.shields.io/badge/GitHub-elmon877-111827?style=for-the-badge&logo=github)](https://github.com/elmon877)
-[![Profile Views](https://komarev.com/ghpvc/?username=elmon877&style=for-the-badge&color=0077ff)](https://github.com/elmon877)
+[![GitHub](https://img.shields.io/badge/GitHub-elmon877-0077FF?style=for-the-badge&logo=github)](https://github.com/elmon877)
 
 </div>
 
@@ -16,90 +14,66 @@
 
 ## 👨‍💻 ABOUT ME
 
-Hi! I'm **Elmon**, a Computer Science student and technology enthusiast.
-
-I love exploring the world of programming, 3D modeling, animation, and creative technology.
+Hello! I'm **Elmon**, a Computer Science student passionate about technology and digital creativity.
 
 - 🎓 Computer Science Student
-- 💻 Interested in Software Development
+- 💻 Software Development
 - 🎨 3D Modeling & Animation
-- 🚀 Exploring new technologies
-- 🔥 Turning ideas into digital experiences
+- 🚀 Creative Technology
+- ⚡ Always learning and building new things
 
----
-
-## 🛠️ TECHNOLOGY & TOOLS
+## 🧰 TECH STACK
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,php,mysql,git,github,vscode,blender&perline=5" />
+[![My Skills](https://skillicons.dev/icons?i=python,html,css,js,php,mysql,git,github,vscode,blender&perline=5)](https://skillicons.dev)
 
 </div>
 
----
-
-## 📊 GITHUB STATISTICS
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=elmon877&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00A6FF&icon_color=00A6FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=elmon877&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00A6FF&icon_color=00A6FF" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elmon877&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elmon877&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=elmon877&theme=tokyonight&hide_border=true&background=0D1117" />
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com/?user=elmon877&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
 
----
-
-## 🌐 3D CONTRIBUTION GRAPH
+## 🌌 3D CONTRIBUTION GRAPH
 
 <div align="center">
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contribution Graph"/>
+![3D Contribution](./profile-3d-contrib/profile-night-rainbow.svg)
 
 </div>
 
----
-
-## 🚀 MY PROJECTS
-
-<div align="center">
-
-**ELMON STUDIO 3D**
-
-*Where creativity meets technology.*
-
-</div>
-
----
-
-## ⚡ CURRENT MISSION
+## 🚀 MY PHILOSOPHY
 
 ```python
-class Elmon:
+class ElmonStudio:
     def __init__(self):
-        self.role = "Computer Science Student"
-        self.interests = [
-            "Programming",
-            "3D Modeling",
-            "Animation",
-            "Technology"
-        ]
-        self.mission = "Create Something Amazing"
+        self.name = "ELMON STUDIO 3D"
+        self.focus = ["Coding", "3D Design", "Animation"]
+        self.motto = "Imagine. Design. Create."
 
-    def build_future(self):
-        return "Never Stop Learning 🚀"
+    def future(self):
+        return "Building Digital Experiences 🚀"
+
+studio = ElmonStudio()
+print(studio.future())
 ```
-
----
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0077FF,100:00D4FF&height=120&section=footer&text=ELMON%20STUDIO%203D&fontSize=25&fontColor=FFFFFF&animation=fadeIn&fontAlignY=65" />
+---
 
-**THANK YOU FOR VISITING MY PROFILE!**
+**THANK YOU FOR VISITING MY PROFILE**
 
-`DESIGN • DEVELOP • CREATE • INNOVATE`
+`ELMON STUDIO 3D — WHERE IDEAS BECOME REALITY`
 
 </div>
