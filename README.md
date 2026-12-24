@@ -14,13 +14,10 @@
 
 ## 👨‍💻 ABOUT ME
 
-Hello! I'm **Elmon**, a Computer Science student passionate about technology and digital creativity.
+I'm **Elmon**, a Computer Science student who builds software and 3D work.
+I enjoy turning ideas into web apps, models and animations.
 
-- 🎓 Computer Science Student
-- 💻 Software Development
-- 🎨 3D Modeling & Animation
-- 🚀 Creative Technology
-- ⚡ Always learning and building new things
+---
 
 ## 🧰 TECH STACK
 
@@ -34,9 +31,8 @@ Hello! I'm **Elmon**, a Computer Science student passionate about technology and
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=elmon877&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00A6FF&icon_color=00A6FF" />
+<img width="80%" src="https://github-readme-stats.vercel.app/api?username=elmon877&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00A6FF&icon_color=00A6FF" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elmon877&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 
 <br/>
 
@@ -44,6 +40,7 @@ Hello! I'm **Elmon**, a Computer Science student passionate about technology and
 
 </div>
 
+<!-- Aktifkan setelah workflow berhasil:
 ## 🌌 3D CONTRIBUTION GRAPH
 
 <div align="center">
@@ -51,6 +48,7 @@ Hello! I'm **Elmon**, a Computer Science student passionate about technology and
 ![3D Contribution](./profile-3d-contrib/profile-night-rainbow.svg)
 
 </div>
+-->
 
 ## 🚀 MY PHILOSOPHY
 
